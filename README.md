@@ -1,5 +1,10 @@
 # Project INDRA (`v0.1.0`)
 
+[![Lean 4.37.0](https://img.shields.io/badge/Lean-v4.37.0-blue.svg)](https://lean-lang.org/)
+[![Lean Action CI](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824585.svg)](https://doi.org/10.5281/zenodo.25824585)
+
 **Marked Aczel Hypersets (`ZFAU`), Rieger–Bernays Axiom Separation, Counter-Free Modal Expansion, Coalgebraic Phase-Gap Dynamics, and Barwise's Three Views of Common Knowledge in Lean 4.**
 
 - **Toolchain**: `leanprover/lean4:v4.37.0` / `mathlib4` `v4.37.0` (`module` system + `weak.linter.mathlibStandardSet = true`, `relaxedAutoImplicit = false`)

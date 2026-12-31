@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you reference this Lean 4 formalization, please cite it using these metadata."
 title: "Project INDRA: Marked Aczel Hypersets, Rieger-Bernays Axiom Separation, Ultrametric Phase-Gap Dynamics, and Barwise Common Knowledge in Lean 4"
 version: 0.1.0
+doi: "10.5281/zenodo.25824585"
 date-released: 2026-12-31
 license: Apache-2.0
 repository-code: "https://github.com/Phago000/Project-INDRA"
