@@ -3,7 +3,7 @@
 [![Lean 4.37.0](https://img.shields.io/badge/Lean-v4.37.0-blue.svg)](https://lean-lang.org/)
 [![Lean Action CI](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824585.svg)](https://doi.org/10.5281/zenodo.25824585)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25828273.svg)](https://doi.org/10.5281/zenodo.25828273)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1W-N_2n36QHBFftB9dkJgaNZavF2pjzYi)
 
 **Marked Aczel Hypersets (`ZFAU`), Four-Universe Anti-Foundation Separation (`Foundation` / `AFA` / `Rieger–Bernays` / Full `BAFA`), Winskel Prime Event Structure Representation, Coalgebraic Phase-Gap & Coupled Feedback Dynamics, and Barwise's Three Views of Common Knowledge in Lean 4.**
@@ -35,7 +35,7 @@ Project INDRA is a self-contained, universe-polymorphic Lean 4 formalization bri
 | **`M4` — Barwise (1988) Common Knowledge** | `Indra/Epistemic/{SituationFrame,BarwiseCommonKnowledge}.lean` | Situation-augmented neighborhood frames (`SitFrame` with `[Nonempty I]`) unifying Iterate (`CK_iter`), Fixed-Point (`CK_fix` via `OrderHom.gfp`), and Shared-Environment (`CK_shared`). Full 2-agent **S4 topological interior** separation (`s4CounterFrame`, closure ordinal `ω + 1`, `CK_fix = ∅ ⊊ {none} = CK_iter`) and **S5 opaque-situation** separation (`CK_shared ⊊ CK_fix`). Non-circular 3-way equivalences for reflexive Kripke frames (`kripke_three_views_equiv`) and finite transparent frames (`finite_transparent_three_views_equiv`). Canonical Aczel hyperset Kripke frame (`aczelSitFrame`) with `aczelCommonSit_all_three_views`, `aczelTruncSit_iter_iff`, and `aczelSitFrame_hml_semantic_bridge`. |
 | **`M5` — Core Root & Audit** | `Indra.lean`, `Indra/Audit.lean` | Quiet public root + standalone `128`-theorem `#print axioms` audit script. |
 
-### Additive Extensions (`v0.2.0`, `import Indra.Extensions` — `5` files, `4,870` LOC)
+### Additive Extensions (`v0.2.0`, `import Indra.Extensions` — `5` files, `4,870` LOC, DOI `10.5281/zenodo.25828273`)
 
 | Layer | Files | Key Formalized Results |
 | :--- | :--- | :--- |

@@ -3,6 +3,7 @@ message: "If you reference this Lean 4 formalization, please cite it using these
 title: "Project INDRA: Marked Aczel Hypersets, Four-Universe Anti-Foundation Separation (BAFA), Winskel Prime Event Structure Representation, Coupled Feedback Dynamics, and Barwise Common Knowledge in Lean 4"
 version: 0.2.0
 date-released: 2026-12-31
+doi: "10.5281/zenodo.25828273"
 license: Apache-2.0
 repository-code: "https://github.com/Phago000/Project-INDRA"
 authors:
