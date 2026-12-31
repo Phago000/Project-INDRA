@@ -4,7 +4,7 @@
 [![Lean Action CI](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25828273.svg)](https://doi.org/10.5281/zenodo.25828273)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1W-N_2n36QHBFftB9dkJgaNZavF2pjzYi)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Phago000/Project-INDRA/blob/main/colab/Project_INDRA_Independent_Verify.ipynb)
 
 **Marked Aczel Hypersets (`ZFAU`), Four-Universe Anti-Foundation Separation (`Foundation` / `AFA` / `Rieger–Bernays` / Full `BAFA`), Winskel Prime Event Structure Representation, Coalgebraic Phase-Gap & Coupled Feedback Dynamics, and Barwise's Three Views of Common Knowledge in Lean 4.**
 
