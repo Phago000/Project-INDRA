@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference this Lean 4 formalization, please cite it using these metadata."
+title: "Project INDRA: Marked Aczel Hypersets, Rieger-Bernays Axiom Separation, Ultrametric Phase-Gap Dynamics, and Barwise Common Knowledge in Lean 4"
+version: 0.1.0
+date-released: 2026-12-31
+license: Apache-2.0
+repository-code: "https://github.com/Phago000/Project-INDRA"
+authors:
+  - alias: Phago000
+keywords:
+  - lean4
+  - mathlib4
+  - formal-verification
+  - non-well-founded-sets
+  - hypersets
+  - aczel-anti-foundation
+  - rieger-bernays
+  - common-knowledge
+  - barwise
+  - coalgebra
