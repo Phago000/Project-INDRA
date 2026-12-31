@@ -4,6 +4,7 @@
 [![Lean Action CI](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824585.svg)](https://doi.org/10.5281/zenodo.25824585)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Phago000/Project-INDRA/blob/main/colab/Project_INDRA_Independent_Verify.ipynb)
 
 **Marked Aczel Hypersets (`ZFAU`), Rieger–Bernays Axiom Separation, Counter-Free Modal Expansion, Coalgebraic Phase-Gap Dynamics, and Barwise's Three Views of Common Knowledge in Lean 4.**
 
@@ -56,6 +57,8 @@ lake build Indra
 # 3. Run the standalone 128-theorem kernel axiom audit
 lake env lean Indra/Audit.lean
 ```
+
+To reproduce the full check on a clean Linux x86_64 VM without installing Lean locally, open [colab/Project_INDRA_Independent_Verify.ipynb](colab/Project_INDRA_Independent_Verify.ipynb) in Google Colab (verifies `21/21` source/config SHA-256s, runs the static scan across all `18` `.lean` files, executes a 0-warning `lake build Indra`, and checks `Indra/Audit.lean` `128/128` 0-DIFF).
 
 ## License & Citation
 
