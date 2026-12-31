@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 message: "If you reference this Lean 4 formalization, please cite it using these metadata."
-title: "Project INDRA: Marked Aczel Hypersets, Rieger-Bernays Axiom Separation, Ultrametric Phase-Gap Dynamics, and Barwise Common Knowledge in Lean 4"
-version: 0.1.0
-doi: "10.5281/zenodo.25824585"
+title: "Project INDRA: Marked Aczel Hypersets, Four-Universe Anti-Foundation Separation (BAFA), Winskel Prime Event Structure Representation, Coupled Feedback Dynamics, and Barwise Common Knowledge in Lean 4"
+version: 0.2.0
 date-released: 2026-12-31
 license: Apache-2.0
 repository-code: "https://github.com/Phago000/Project-INDRA"
@@ -15,7 +14,12 @@ keywords:
   - non-well-founded-sets
   - hypersets
   - aczel-anti-foundation
+  - boffa-anti-foundation
   - rieger-bernays
+  - winskel-event-structures
+  - prime-algebraic-domains
+  - petri-nets
+  - lyapunov-stability
   - common-knowledge
   - barwise
   - coalgebra
