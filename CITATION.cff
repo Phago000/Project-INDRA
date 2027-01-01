@@ -3,6 +3,7 @@ message: "If you reference this Lean 4 formalization, please cite it using these
 title: "Project INDRA: Marked Aczel Hypersets, Full BAFA Separation, Transfinite Beth-Tower Surge Dynamics, Winskel Category Equivalence, Engelfriet 1-Safe Petri Unfolding, Barwise Common Knowledge, and Kripke Strong Kleene Truth in Lean 4"
 version: 0.3.0
 date-released: 2027-01-01
+doi: "10.5281/zenodo.25859829"
 license: Apache-2.0
 repository-code: "https://github.com/Phago000/Project-INDRA"
 authors:

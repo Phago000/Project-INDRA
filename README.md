@@ -1,5 +1,11 @@
 # Project INDRA (`v0.3.0`)
 
+[![Lean 4.37.0](https://img.shields.io/badge/Lean-v4.37.0-blue.svg)](https://lean-lang.org/)
+[![Lean Action CI](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Phago000/Project-INDRA/actions/workflows/lean_action_ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25859829.svg)](https://doi.org/10.5281/zenodo.25859829)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Phago000/Project-INDRA/blob/main/colab/Project_INDRA_Independent_Verify.ipynb)
+
 **Marked Aczel Hypersets (`ZFAU`), Four-Universe Anti-Foundation Separation (`Foundation` / `AFA` / `Rieger–Bernays` / Full `BAFA`), Transfinite Beth-Tower Hypersets & Dual-Mode Surge Dynamics, Categorical Lawvere & Winskel Full Category Equivalence (`PESCat ≌ PrimeAlgDomCat`), Engelfriet 1-Safe Petri Net Unfolding, Barwise Common Knowledge, and Kripke Strong Kleene `K₃` Partial Truth in Lean 4.**
 
 - **Toolchain**: `leanprover/lean4:v4.37.0` / `mathlib4` `v4.37.0` (`module` system + `weak.linter.mathlibStandardSet = true`, `relaxedAutoImplicit = false`)
@@ -8,7 +14,7 @@
 - **Audit Status**: **`311 / 311`** flagship declarations verified strictly within Lean's standard classical whitelist `{propext, Classical.choice, Quot.sound}`:
   - `Indra/Audit.lean` (`v0.1.0` core, DOI `10.5281/zenodo.25824585`): **`128 / 128`** (`6` zero-axiom, `31` nonempty choice-free subsets, `91` standard classical; normalized SHA-256 `C9B6B6142EAA51F0FB166BB3FE2DEF88F90330FBE64596D7BC1F281482A00321`)
   - `Indra/AuditExtensions.lean` (`v0.2.0` extensions, DOI `10.5281/zenodo.25828273`): **`76 / 76`** (`6` zero-axiom, `7` nonempty choice-free subsets, `63` standard classical; normalized SHA-256 `AF91DAF67F1BC499894443167B67BEC3DB1F7EDCFDAB8317A87EBB9C65BDF8D4`, `0` `set_option` overrides)
-  - `Indra/AuditSynthesis.lean` (`v0.3.0` synthesis): **`107 / 107`** (`17` zero-axiom, `4` nonempty choice-free subsets, `86` standard classical; normalized SHA-256 `218F698243CC9D1EBD2C2FE2A6C94594C1E5ADF418C35D6CB443F8830845324F`, `0` `set_option` overrides)
+  - `Indra/AuditSynthesis.lean` (`v0.3.0` synthesis, DOI `10.5281/zenodo.25859829`): **`107 / 107`** (`17` zero-axiom, `4` nonempty choice-free subsets, `86` standard classical; normalized SHA-256 `218F698243CC9D1EBD2C2FE2A6C94594C1E5ADF418C35D6CB443F8830845324F`, `0` `set_option` overrides)
   - All three releases (`v0.1.0`, `v0.2.0`, `v0.3.0`) passed multi-round red-team and blind TCB **`SEAL`** audits.
 
 ---
@@ -39,7 +45,7 @@ Project INDRA is a self-contained, universe-polymorphic Lean 4 formalization bri
 | **`E3` — General Petri / Lyapunov / Circulant & 5-Phase Dynamics** | `Indra/Extensions/FiveElementDamping.lean` (`1,049` LOC) | Arithmetic (`five_unique_dual_hamiltonian_complete`, `five_unique_dual_hamiltonian_edges`) and **finite-graph uniqueness (`five_unique_dual_cycle_tournament`)** proving `n = 5` is the unique order `3 ≤ n` admitting an exact off-diagonal partition by two fixed-point-free maps (`fivePhase_K5_tournament_decomposition`). General Murata Petri-net P-invariant conservation, boundedness, and `Set.Finite` reachability (`petri_pInvariant_conserved`, `petri_pInvariant_bounded`, `petri_pInvariant_finite_reachability`) plus transitive cyclic-successor L4 liveness criterion (`petri_live_iff_of_cyclic_successor`), instantiated on dual-advance `fivePhaseNet` (`fivePhaseNet_live_iff`, `fivePhaseNet_deadlock_adjacent`). General discrete Lyapunov vs. `PutGetLens` incompatibility (`lyapunov_unique_fix_and_decay`, `lyapunov_incompatible_with_lens_no_fix`) and general `ZMod n` circulant mass-balance bifurcation (`circulant_mass_step`, `circulant_runaway_of_supercritical`, `circulant_negativity_of_overdamped`). Uniform-drive `(3/5, 1/2, 1/10)` 3-regime bifurcation (`β ∈ {0, 1/5, 3/2}`), exact `99/100` SOS Lyapunov contraction (`fiveStep_lyapunov_contraction`, `fiveStep_global_exponential_convergence`) paired with a kernel-certified `ℓ¹`-expansion witness on `T_bal` (`fiveStep_beats_l1_triangle_bound`: `13/10 > 1`), conservative period-10 dual shift `coupledAct`, and the 3-pole dissipative / conservative / aperiodic lens trichotomy (`fivePhase_dissipative_conservative_lens_trichotomy`). |
 | **`E4` — Extensions Root & Audit** | `Indra/Extensions.lean`, `Indra/AuditExtensions.lean` | Quiet public additive root + standalone `76`-theorem `#print axioms` audit script. |
 
-### Additive Synthesis (`v0.3.0`, `import Indra.Synthesis` — `6` files, `4,879` LOC)
+### Additive Synthesis (`v0.3.0`, `import Indra.Synthesis` — `6` files, `4,879` LOC, DOI `10.5281/zenodo.25859829`)
 
 | Layer | Files | Key Formalized Results |
 | :--- | :--- | :--- |
