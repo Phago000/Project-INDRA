@@ -1,9 +1,8 @@
 cff-version: 1.2.0
 message: "If you reference this Lean 4 formalization, please cite it using these metadata."
-title: "Project INDRA: Marked Aczel Hypersets, Four-Universe Anti-Foundation Separation (BAFA), Winskel Prime Event Structure Representation, Coupled Feedback Dynamics, and Barwise Common Knowledge in Lean 4"
-version: 0.2.0
-date-released: 2026-12-31
-doi: "10.5281/zenodo.25828273"
+title: "Project INDRA: Marked Aczel Hypersets, Full BAFA Separation, Transfinite Beth-Tower Surge Dynamics, Winskel Category Equivalence, Engelfriet 1-Safe Petri Unfolding, Barwise Common Knowledge, and Kripke Strong Kleene Truth in Lean 4"
+version: 0.3.0
+date-released: 2027-01-01
 license: Apache-2.0
 repository-code: "https://github.com/Phago000/Project-INDRA"
 authors:
@@ -17,10 +16,17 @@ keywords:
   - aczel-anti-foundation
   - boffa-anti-foundation
   - rieger-bernays
+  - beth-numbers
+  - category-theory
+  - cartesian-closed-categories
   - winskel-event-structures
   - prime-algebraic-domains
   - petri-nets
+  - petri-net-unfolding
+  - occurrence-nets
   - lyapunov-stability
   - common-knowledge
   - barwise
+  - kripke-truth
+  - strong-kleene-logic
   - coalgebra
